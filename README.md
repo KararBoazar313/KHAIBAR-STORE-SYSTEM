@@ -22,4 +22,4 @@ Static Persian RTL demo storefront. It supports local demo-order creation, local
 6. Customer order status based only on trusted payment/supplier confirmations.
 
 ## Deploy
-GitHub Actions workflow publishes the root directory to GitHub Pages when Pages is configured to use GitHub Actions.
+The GitHub Actions workflow attempts to enable GitHub Pages and publish the root directory on each push to main. The first deployment still depends on the repository's Pages permissions and GitHub account settings.
